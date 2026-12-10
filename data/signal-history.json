@@ -3,6 +3,1564 @@
   "started_at": "2026-11-16T20:20:34.195Z",
   "signals": [
     {
+      "id": "2026-12-10:BA:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "BA",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 96,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 158.03999,
+      "planned_entry": 159.39045000000002,
+      "planned_stop": 174.49001,
+      "planned_target": 129.19133000000002,
+      "regime": "MIXED",
+      "rs": -2.0423576688684553,
+      "relative_volume": 1.357170437208847,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 16,
+        "Volume": 15,
+        "Structure": 10,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:WFC:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "WFC",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 96,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 76.81,
+      "planned_entry": 78.24167999999999,
+      "planned_stop": 82.26,
+      "planned_target": 70.20503999999995,
+      "regime": "MIXED",
+      "rs": -3.066792185716649,
+      "relative_volume": 1.3442092926988831,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 16,
+        "Relative strength": 20,
+        "Volume": 15,
+        "Structure": 10,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:MS:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "MS",
+      "side": "SHORT",
+      "status": "SETUP",
+      "score": 95,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 162.37,
+      "planned_entry": 162.41742000000002,
+      "planned_stop": 173.86,
+      "planned_target": 139.53226000000004,
+      "regime": "MIXED",
+      "rs": -7.404528754448458,
+      "relative_volume": 1.0593351829038398,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 10,
+        "Structure": 10,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:C:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "C",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 93,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 108.99,
+      "planned_entry": 109.88001,
+      "planned_stop": 117.6,
+      "planned_target": 94.44003000000001,
+      "regime": "MIXED",
+      "rs": -4.84237845973301,
+      "relative_volume": 1.16878701921281,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 16,
+        "Relative strength": 20,
+        "Volume": 12,
+        "Structure": 10,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:UBER:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "UBER",
+      "side": "SHORT",
+      "status": "SETUP",
+      "score": 93,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 60.55,
+      "planned_entry": 60.709230000000005,
+      "planned_stop": 66.21,
+      "planned_target": 49.70769000000003,
+      "regime": "MIXED",
+      "rs": -6.921138179281683,
+      "relative_volume": 1.1513942804697275,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 16,
+        "Relative strength": 20,
+        "Volume": 12,
+        "Structure": 10,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:BAC:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "BAC",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 92,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 45.32,
+      "planned_entry": 45.904050000000005,
+      "planned_stop": 47.921240788150236,
+      "planned_target": 41.869668423699544,
+      "regime": "MIXED",
+      "rs": -2.5406798231533467,
+      "relative_volume": 1.3105050251959967,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 16,
+        "Relative strength": 16,
+        "Volume": 15,
+        "Structure": 10,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:LULU:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "LULU",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 90,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 94.18,
+      "planned_entry": 91.34855999999999,
+      "planned_stop": 105.54,
+      "planned_target": 62.96567999999996,
+      "regime": "MIXED",
+      "rs": -4.938866907954242,
+      "relative_volume": 1.5235067641927498,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 15,
+        "Structure": 3,
+        "Risk": 7
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:ADBE:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "ADBE",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 89,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 204.015,
+      "planned_entry": 206.44334001000001,
+      "planned_stop": 227.28999,
+      "planned_target": 164.75004003000006,
+      "regime": "MIXED",
+      "rs": -6.724041331804598,
+      "relative_volume": 3.1470540160832727,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 16,
+        "Relative strength": 20,
+        "Volume": 8,
+        "Structure": 10,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:CRDO:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "CRDO",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 87,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 86.78,
+      "planned_entry": 88.738173,
+      "planned_stop": 110.72087124399452,
+      "planned_target": 44.772776512010964,
+      "regime": "MIXED",
+      "rs": -31.221282369412695,
+      "relative_volume": 0.8057242660364591,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 7,
+        "Structure": 10,
+        "Risk": 5
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:NKE:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "NKE",
+      "side": "SHORT",
+      "status": "SETUP",
+      "score": 87,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 34.09,
+      "planned_entry": 33.84612,
+      "planned_stop": 36.32,
+      "planned_target": 28.898359999999997,
+      "regime": "MIXED",
+      "rs": -2.6104402224069956,
+      "relative_volume": 1.0508331473824293,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 16,
+        "Volume": 10,
+        "Structure": 6,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:GS:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "GS",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 85,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 790.64001,
+      "planned_entry": 767.42106075,
+      "planned_stop": 839.84998,
+      "planned_target": 622.5632222500002,
+      "regime": "MIXED",
+      "rs": -6.775906501260332,
+      "relative_volume": 0.8447653785003716,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 7,
+        "Structure": 3,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:JPM:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "JPM",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 85,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 303.17999,
+      "planned_entry": 305.07462,
+      "planned_stop": 322.51001,
+      "planned_target": 270.2038399999999,
+      "regime": "MIXED",
+      "rs": -4.298660004703758,
+      "relative_volume": 1.2660434400687435,
+      "factors": {
+        "Trend": 17,
+        "Momentum": 16,
+        "Relative strength": 20,
+        "Volume": 12,
+        "Structure": 10,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:RTX:LONG:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "RTX",
+      "side": "LONG",
+      "status": "WATCH",
+      "score": 85,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 204.72,
+      "planned_entry": 209.97976999999997,
+      "planned_stop": 201.34,
+      "planned_target": 227.2593099999999,
+      "regime": "MIXED",
+      "rs": 9.500342940367645,
+      "relative_volume": 0.9640701998728562,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 7,
+        "Structure": 3,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:ASML:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "ASML",
+      "side": "SHORT",
+      "status": "SETUP",
+      "score": 84,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 1247.01001,
+      "planned_entry": 1233.8648800199999,
+      "planned_stop": 1353.59998,
+      "planned_target": 994.3946800599997,
+      "regime": "MIXED",
+      "rs": -11.319794133315552,
+      "relative_volume": 1.234805887403184,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 14,
+        "Relative strength": 17,
+        "Volume": 12,
+        "Structure": 6,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:CAT:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "CAT",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 84,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 530.20001,
+      "planned_entry": 511.99749998999994,
+      "planned_stop": 593.57001,
+      "planned_target": 348.85247996999976,
+      "regime": "MIXED",
+      "rs": -4.4587495744992545,
+      "relative_volume": 1.4546114759007889,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 14,
+        "Relative strength": 20,
+        "Volume": 15,
+        "Structure": 0,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:MSFT:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "MSFT",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 84,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 441.60001,
+      "planned_entry": 445.68387,
+      "planned_stop": 477.82999,
+      "planned_target": 381.39163,
+      "regime": "MIXED",
+      "rs": -7.686306333684367,
+      "relative_volume": 0.91804589764402,
+      "factors": {
+        "Trend": 17,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 7,
+        "Structure": 10,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:NOW:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "NOW",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 84,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 79.95,
+      "planned_entry": 82.917,
+      "planned_stop": 91.53307546693932,
+      "planned_target": 65.68484906612136,
+      "regime": "MIXED",
+      "rs": -14.786289763524863,
+      "relative_volume": 1.228481874149888,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 10,
+        "Relative strength": 20,
+        "Volume": 12,
+        "Structure": 10,
+        "Risk": 7
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:ORCL:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "ORCL",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 84,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 96.76,
+      "planned_entry": 92.17773,
+      "planned_stop": 104.73514631593963,
+      "planned_target": 67.06289736812073,
+      "regime": "MIXED",
+      "rs": -17.218941381486353,
+      "relative_volume": 1.1584799047129029,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 12,
+        "Structure": 0,
+        "Risk": 7
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:ATI:LONG:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "ATI",
+      "side": "LONG",
+      "status": "WATCH",
+      "score": 83,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 199.59,
+      "planned_entry": 210.76055,
+      "planned_stop": 193.28262061781356,
+      "planned_target": 245.71640876437286,
+      "regime": "MIXED",
+      "rs": 13.84203433677168,
+      "relative_volume": 1.6130222409128785,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 8,
+        "Structure": 0,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:CRM:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "CRM",
+      "side": "SHORT",
+      "status": "SETUP",
+      "score": 83,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 169.42,
+      "planned_entry": 167.71212,
+      "planned_stop": 189.89999,
+      "planned_target": 123.33637999999999,
+      "regime": "MIXED",
+      "rs": -14.876901585067037,
+      "relative_volume": 1.259261449339909,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 16,
+        "Relative strength": 20,
+        "Volume": 9,
+        "Structure": 6,
+        "Risk": 7
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:NVDA:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "NVDA",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 83,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 125.57,
+      "planned_entry": 126.41346,
+      "planned_stop": 145.23837646571266,
+      "planned_target": 88.76362706857468,
+      "regime": "MIXED",
+      "rs": -20.19458982023292,
+      "relative_volume": 0.7191850946211834,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 16,
+        "Relative strength": 20,
+        "Volume": 7,
+        "Structure": 10,
+        "Risk": 5
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:QCOM:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "QCOM",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 81,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 151.96001,
+      "planned_entry": 153.3465,
+      "planned_stop": 168.4583999665459,
+      "planned_target": 123.12270006690818,
+      "regime": "MIXED",
+      "rs": -6.048861753545854,
+      "relative_volume": 0.8037240403765248,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 12,
+        "Volume": 7,
+        "Structure": 10,
+        "Risk": 7
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:ABNB:LONG:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "ABNB",
+      "side": "LONG",
+      "status": "WATCH",
+      "score": 80,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 184.07001,
+      "planned_entry": 189.95977,
+      "planned_stop": 179.0638182065498,
+      "planned_target": 211.75167358690038,
+      "regime": "MIXED",
+      "rs": 9.034212411555808,
+      "relative_volume": 1.1431799880653521,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 5,
+        "Structure": 0,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:AXP:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "AXP",
+      "side": "SHORT",
+      "status": "SETUP",
+      "score": 80,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 302.17999,
+      "planned_entry": 302.04765999,
+      "planned_stop": 316.82001,
+      "planned_target": 272.50295996999995,
+      "regime": "MIXED",
+      "rs": 0.9333929483651637,
+      "relative_volume": 1.1196536929266605,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 3,
+        "Volume": 12,
+        "Structure": 10,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:HIMS:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "HIMS",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 80,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 13.32,
+      "planned_entry": 13.44654,
+      "planned_stop": 15.643673573712485,
+      "planned_target": 9.052272852575031,
+      "regime": "MIXED",
+      "rs": -28.581248096616584,
+      "relative_volume": 1.0726269892398452,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 10,
+        "Relative strength": 20,
+        "Volume": 10,
+        "Structure": 10,
+        "Risk": 5
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:IAI:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "IAI",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 80,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 169.59,
+      "planned_entry": 166.3335,
+      "planned_stop": 176.98,
+      "planned_target": 145.04049999999998,
+      "regime": "MIXED",
+      "rs": -0.9087550666026623,
+      "relative_volume": 10.023302103836539,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 14,
+        "Relative strength": 13,
+        "Volume": 15,
+        "Structure": 3,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:AMBA:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "AMBA",
+      "side": "SHORT",
+      "status": "SETUP",
+      "score": 79,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 30.83,
+      "planned_entry": 30.4695,
+      "planned_stop": 37.0769225533636,
+      "planned_target": 17.254654893272797,
+      "regime": "MIXED",
+      "rs": -43.2530429648623,
+      "relative_volume": 0.6276246334632573,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 16,
+        "Relative strength": 20,
+        "Volume": 7,
+        "Structure": 6,
+        "Risk": 5
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:ARM:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "ARM",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 79,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 152.12,
+      "planned_entry": 143.40645,
+      "planned_stop": 169.0188890781138,
+      "planned_target": 92.18157184377242,
+      "regime": "MIXED",
+      "rs": -17.78563222320343,
+      "relative_volume": 1.3374699021811411,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 14,
+        "Relative strength": 20,
+        "Volume": 15,
+        "Structure": 0,
+        "Risk": 5
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:LMT:LONG:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "LMT",
+      "side": "LONG",
+      "status": "WATCH",
+      "score": 78,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 618.34998,
+      "planned_entry": 629.3887700099999,
+      "planned_stop": 602.7775714755771,
+      "planned_target": 682.6111670788455,
+      "regime": "MIXED",
+      "rs": 9.372712486374624,
+      "relative_volume": 0.6440873154088845,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 0,
+        "Structure": 3,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:SOFI:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "SOFI",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 78,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 12.65,
+      "planned_entry": 11.938049999999999,
+      "planned_stop": 13.52,
+      "planned_target": 8.774149999999997,
+      "regime": "MIXED",
+      "rs": -14.838475736748702,
+      "relative_volume": 1.2060683430274175,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 14,
+        "Relative strength": 20,
+        "Volume": 12,
+        "Structure": 0,
+        "Risk": 7
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:V:LONG:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "V",
+      "side": "LONG",
+      "status": "WATCH",
+      "score": 78,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 430.51001,
+      "planned_entry": 441.93147998999996,
+      "planned_stop": 426.8100665105342,
+      "planned_target": 472.1743069489314,
+      "regime": "MIXED",
+      "rs": 8.576618483433752,
+      "relative_volume": 0.7315031745235613,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 0,
+        "Structure": 3,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:CMPS:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "CMPS",
+      "side": "SHORT",
+      "status": "SETUP",
+      "score": 77,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 8.27,
+      "planned_entry": 8.24175,
+      "planned_stop": 10.13,
+      "planned_target": 4.4652499999999975,
+      "regime": "MIXED",
+      "rs": -3.6642055250654892,
+      "relative_volume": 0.7234978835513458,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 14,
+        "Relative strength": 20,
+        "Volume": 7,
+        "Structure": 6,
+        "Risk": 5
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:LRCX:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "LRCX",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 76,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 177.87,
+      "planned_entry": 171.08547327,
+      "planned_stop": 200.78,
+      "planned_target": 111.69641980999998,
+      "regime": "MIXED",
+      "rs": -17.06163089258984,
+      "relative_volume": 1.1393018811330473,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 14,
+        "Relative strength": 20,
+        "Volume": 12,
+        "Structure": 0,
+        "Risk": 5
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:MSTR:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "MSTR",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 76,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 64.33,
+      "planned_entry": 60.889050000000005,
+      "planned_stop": 74.87606095099437,
+      "planned_target": 32.91502809801127,
+      "regime": "MIXED",
+      "rs": -40.01026895142472,
+      "relative_volume": 1.010735694199901,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 16,
+        "Relative strength": 20,
+        "Volume": 10,
+        "Structure": 0,
+        "Risk": 5
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:SOXL:SHORT:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "SOXL",
+      "side": "SHORT",
+      "status": "WATCH",
+      "score": 76,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 30.56,
+      "planned_entry": 24.58539,
+      "planned_stop": 40.75,
+      "planned_target": -7.743829999999999,
+      "regime": "MIXED",
+      "rs": -46.30694367439155,
+      "relative_volume": 1.109374101703675,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 14,
+        "Relative strength": 20,
+        "Volume": 12,
+        "Structure": 0,
+        "Risk": 5
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:ABBV:LONG:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "ABBV",
+      "side": "LONG",
+      "status": "WATCH",
+      "score": 75,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 293.04001,
+      "planned_entry": 303.28299000999993,
+      "planned_stop": 285.42001,
+      "planned_target": 339.0089500299998,
+      "regime": "MIXED",
+      "rs": 6.753391607877912,
+      "relative_volume": 1.1595211382850075,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 8,
+        "Relative strength": 20,
+        "Volume": 12,
+        "Structure": 0,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:AMGN:LONG:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "AMGN",
+      "side": "LONG",
+      "status": "WATCH",
+      "score": 75,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 471.67001,
+      "planned_entry": 489.01852999999994,
+      "planned_stop": 467.4902836342433,
+      "planned_target": 532.0750227315132,
+      "regime": "MIXED",
+      "rs": 8.753550959991408,
+      "relative_volume": 0.8001872076248276,
+      "factors": {
+        "Trend": 25,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 0,
+        "Structure": 0,
+        "Risk": 10
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10:APP:LONG:34a25d49cde7",
+      "signal_date": "2026-12-10",
+      "recorded_at": "2026-12-10T23:50:56.167Z",
+      "ticker": "APP",
+      "side": "LONG",
+      "status": "WATCH",
+      "score": 75,
+      "model_hash": "34a25d49cde7",
+      "origin": "prospective",
+      "signal_close": 438.37,
+      "planned_entry": 444.9745299999999,
+      "planned_stop": 378,
+      "planned_target": 578.9235899999996,
+      "regime": "MIXED",
+      "rs": 15.712076418136622,
+      "relative_volume": 1.2274972209578838,
+      "factors": {
+        "Trend": 17,
+        "Momentum": 20,
+        "Relative strength": 20,
+        "Volume": 5,
+        "Structure": 6,
+        "Risk": 7
+      },
+      "entry": null,
+      "outcomes": {
+        "2": {
+          "state": "pending",
+          "reason": "Awaiting session 2"
+        },
+        "5": {
+          "state": "pending",
+          "reason": "Awaiting session 5"
+        },
+        "10": {
+          "state": "pending",
+          "reason": "Awaiting session 10"
+        }
+      }
+    },
+    {
       "id": "2026-12-09:ABNB:LONG:34a25d49cde7",
       "signal_date": "2026-12-09",
       "recorded_at": "2026-12-09T23:42:05.030Z",
@@ -27,7 +1585,11 @@
         "Structure": 10,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 188,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -68,7 +1630,11 @@
         "Structure": 10,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 197.71001,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -109,7 +1675,11 @@
         "Structure": 10,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 341.85999,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -150,7 +1720,11 @@
         "Structure": 10,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 60.925,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -191,7 +1765,11 @@
         "Structure": 10,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 436.29001,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -232,7 +1810,11 @@
         "Structure": 6,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 45.9,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -273,7 +1855,11 @@
         "Structure": 3,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 205.11,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -314,7 +1900,11 @@
         "Structure": 10,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 187.19,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -355,7 +1945,11 @@
         "Structure": 3,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 110.86,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -396,7 +1990,11 @@
         "Structure": 0,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 97.52,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -437,7 +2035,11 @@
         "Structure": 6,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 474.28,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -478,7 +2080,11 @@
         "Structure": 10,
         "Risk": 7
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 36.03,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -519,7 +2125,11 @@
         "Structure": 6,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 620,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -560,7 +2170,11 @@
         "Structure": 6,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 669.03003,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -601,7 +2215,11 @@
         "Structure": 6,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 78.49,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -642,7 +2260,11 @@
         "Structure": 10,
         "Risk": 7
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 407.60001,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -683,7 +2305,11 @@
         "Structure": 3,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 453.41299,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -724,7 +2350,11 @@
         "Structure": 3,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 160.75,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -765,7 +2395,11 @@
         "Structure": 0,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 349.25,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -806,7 +2440,11 @@
         "Structure": 0,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 231.67999,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -847,7 +2485,11 @@
         "Structure": 10,
         "Risk": 7
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 349.34799,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -888,7 +2530,11 @@
         "Structure": 0,
         "Risk": 7
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 172.39999,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -929,7 +2575,11 @@
         "Structure": 0,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 803.5,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -970,7 +2620,11 @@
         "Structure": 3,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 310,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -1011,7 +2665,11 @@
         "Structure": 0,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 166.97,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -1052,7 +2710,11 @@
         "Structure": 0,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 34.75,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -1093,7 +2755,11 @@
         "Structure": 6,
         "Risk": 7
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-10",
+        "open": 150.78,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
           "state": "pending",
@@ -1141,8 +2807,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 94.18,
+          "return_pct": -1.236160378372575,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1179,11 +2849,19 @@
         "Structure": 6,
         "Risk": 10
       },
-      "entry": null,
+      "entry": {
+        "date": "2026-12-09",
+        "open": 203.67999,
+        "observed_at": "2026-12-10T23:50:56.167Z"
+      },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 199.59,
+          "return_pct": -2.008047034959104,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1227,8 +2905,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 60.55,
+          "return_pct": 2.0067972163780534,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1272,8 +2954,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 45.32,
+          "return_pct": 2.6004728132387744,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1317,8 +3003,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 618.34998,
+          "return_pct": -0.5868199356913295,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1362,8 +3052,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 663.34003,
+          "return_pct": -1.6851669106677902,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1407,8 +3101,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 430.51001,
+          "return_pct": -1.2886043152271043,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1452,8 +3150,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 86.78,
+          "return_pct": 3.698689423279655,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1497,8 +3199,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 76.81,
+          "return_pct": 3.4322353532813765,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1542,8 +3248,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 442.37,
+          "return_pct": 1.9135254988913553,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1587,8 +3297,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 204.72,
+          "return_pct": 0.28411874203977394,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1632,8 +3346,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 11.65,
+          "return_pct": 3.639371381306866,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1677,8 +3395,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 303.17999,
+          "return_pct": 2.536412944468691,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1722,8 +3444,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 108.99,
+          "return_pct": 3.548672566371691,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1767,8 +3493,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 12.65,
+          "return_pct": 4.094010614101585,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1812,8 +3542,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 234.57001,
+          "return_pct": -5.367620776601112,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1857,8 +3591,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 471.67001,
+          "return_pct": -1.9560115148418489,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1902,8 +3640,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 385.31,
+          "return_pct": -2.517332831115404,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1947,8 +3689,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 790.64001,
+          "return_pct": 1.7338047303419812,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -1992,8 +3738,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 169.39,
+          "return_pct": -0.9183492677615201,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2037,8 +3787,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 439.12,
+          "return_pct": -4.224735637085553,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2082,8 +3836,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 87.46,
+          "return_pct": -2.8114234914990544,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2127,8 +3885,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 180.87,
+          "return_pct": -1.2853103405479405,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2172,8 +3934,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 438.37,
+          "return_pct": 0.09704186377188506,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2217,8 +3983,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 335,
+          "return_pct": -0.42209439325562315,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2262,8 +4032,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 341.42999,
+          "return_pct": -3.430820794207501,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2307,8 +4081,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 204.015,
+          "return_pct": 6.3507043217487125,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2352,8 +4130,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 169.42,
+          "return_pct": 6.886507282220389,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2397,8 +4179,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 1369.97998,
+          "return_pct": -3.181626855123665,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2442,8 +4228,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 162.37,
+          "return_pct": 3.4890689794894847,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2487,8 +4277,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 34.09,
+          "return_pct": 0.6122448979591688,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2532,8 +4326,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 96.76,
+          "return_pct": 0.6162695152013065,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2577,8 +4375,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "pending",
-          "reason": "Awaiting session 2"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 164.99001,
+          "return_pct": -4.536243707689636,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -2818,8 +4620,12 @@
       },
       "outcomes": {
         "2": {
-          "state": "missing_data",
-          "reason": "Missing 2026-12-09 close"
+          "state": "complete",
+          "session_date": "2026-12-09",
+          "exit_close": 210.19,
+          "return_pct": 4.995254508217184,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "5": {
           "state": "pending",
@@ -5664,8 +7470,12 @@
           "observed_at": "2026-12-08T23:37:47.122Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 618.34998,
+          "return_pct": -1.177841583032746,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -5713,8 +7523,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 204.72,
+          "return_pct": -2.290950744558995,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -5762,8 +7576,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 335,
+          "return_pct": -1.8861293345829422,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -5811,8 +7629,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 234.57001,
+          "return_pct": -13.438006289573456,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -5860,8 +7682,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 439.12,
+          "return_pct": -4.8060893406297716,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -5909,8 +7735,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 184.07001,
+          "return_pct": 0.8823851319530229,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -5958,8 +7788,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 204.015,
+          "return_pct": 6.5565886502084165,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6007,8 +7841,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 64.33,
+          "return_pct": 8.51820250284413,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6056,8 +7894,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 164.99001,
+          "return_pct": -7.837107585744607,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6105,8 +7947,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 347.87,
+          "return_pct": -17.23489805143822,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6154,8 +8000,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 45.6274496502014,
+          "return_pct": 4.206298879729453,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6203,8 +8053,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 11.65984491081308,
+          "return_pct": 9.261905967295336,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6252,8 +8106,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 34.83,
+          "return_pct": 3.9081145584725308,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6301,8 +8159,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 30.02,
+          "return_pct": -9.714285714285719,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6350,8 +8212,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 9.24,
+          "return_pct": -9.721543722520753,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6399,8 +8265,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 10.66,
+          "return_pct": -7.344632768361592,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6448,8 +8318,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 442.37,
+          "return_pct": -7.171066384937519,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6497,8 +8371,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 471.67001,
+          "return_pct": -2.2850631389048526,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6546,8 +8424,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 663.34003,
+          "return_pct": -1.561149223297864,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6595,8 +8477,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 430.51001,
+          "return_pct": -1.0321816091953928,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6644,8 +8530,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 441.60001,
+          "return_pct": 3.570258683911809,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6693,8 +8583,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 228.39,
+          "return_pct": -5.34625990908284,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6742,8 +8636,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 79.95,
+          "return_pct": 9.199318568994885,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6791,8 +8689,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 100.59,
+          "return_pct": -5.440251572327037,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6840,8 +8742,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 1066.31995,
+          "return_pct": -3.9316742560695506,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6889,8 +8795,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 94.18,
+          "return_pct": 8.925635818586198,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -6938,8 +8848,12 @@
           "observed_at": "2026-12-07T23:35:38.820Z"
         },
         "5": {
-          "state": "pending",
-          "reason": "Awaiting session 5"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 162.37,
+          "return_pct": 6.057625549641288,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -7464,8 +9378,12 @@
           "observed_at": "2026-12-04T23:34:41.550Z"
         },
         "5": {
-          "state": "missing_data",
-          "reason": "Missing 2026-12-09 close"
+          "state": "complete",
+          "session_date": "2026-12-09",
+          "exit_close": 210.19,
+          "return_pct": 5.016243068510762,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         },
         "10": {
           "state": "pending",
@@ -12238,8 +14156,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 795.3237551479154,
+          "return_pct": 2.843414070392969,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12291,8 +14213,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 162.37,
+          "return_pct": 5.538425737390185,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12344,8 +14270,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 341.42999,
+          "return_pct": -4.684403134597115,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12397,8 +14327,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 87.46,
+          "return_pct": -2.7249471693916116,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12450,8 +14384,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 30.83,
+          "return_pct": 14.951724137931045,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12503,8 +14441,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 663.34003,
+          "return_pct": 0.5060651515151449,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12556,8 +14498,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 164.99001,
+          "return_pct": -4.075575581395341,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12609,8 +14555,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 471.67001,
+          "return_pct": 0.78419017094018,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12662,8 +14612,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 347.42174307435766,
+          "return_pct": -3.493965905170715,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12715,8 +14669,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 104.19,
+          "return_pct": -3.4115138592750616,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12768,8 +14726,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 24.93,
+          "return_pct": 5.711043872919818,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12821,8 +14783,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 169.39,
+          "return_pct": -3.022843075513826,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12874,8 +14840,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 178.15380776498918,
+          "return_pct": 7.778330360035223,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12927,8 +14897,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 30.56,
+          "return_pct": 12.909660872043327,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -12980,8 +14954,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 161.00999,
+          "return_pct": -0.7761094072729513,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -13033,8 +15011,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 39.27,
+          "return_pct": 0.7581501137225111,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -13086,8 +15068,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 124.62,
+          "return_pct": -5.505004549590531,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -13139,8 +15125,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 152.12,
+          "return_pct": 11.134473135557489,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -13192,8 +15182,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 9.87,
+          "return_pct": -0.8171603677221695,
+          "result": "loss",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -13245,8 +15239,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 12.65,
+          "return_pct": 6.6420664206642055,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -13298,8 +15296,12 @@
           "observed_at": "2026-12-04T00:23:44.833Z"
         },
         "10": {
-          "state": "pending",
-          "reason": "Awaiting session 10"
+          "state": "complete",
+          "session_date": "2026-12-10",
+          "exit_close": 430.51001,
+          "return_pct": 1.5952825958702066,
+          "result": "win",
+          "observed_at": "2026-12-10T23:50:56.167Z"
         }
       }
     },
@@ -31211,10 +33213,25 @@
         "ATI"
       ],
       "signals_recorded": 27
+    },
+    {
+      "date": "2026-12-10",
+      "model_hash": "34a25d49cde7",
+      "first_recorded_at": "2026-12-10T23:50:56.167Z",
+      "last_recorded_at": "2026-12-10T23:50:56.167Z",
+      "downloaded": 124,
+      "requested": 127,
+      "missing_symbols": [
+        "SPCX",
+        "SQ",
+        "VCX"
+      ],
+      "lagging_symbols": [],
+      "signals_recorded": 38
     }
   ],
-  "updated_at": "2026-12-09T23:42:05.030Z",
-  "last_scan_session": "2026-12-09",
+  "updated_at": "2026-12-10T23:50:56.167Z",
+  "last_scan_session": "2026-12-10",
   "model_hash": "34a25d49cde7",
   "horizons": [
     2,
@@ -31222,8 +33239,5 @@
     10
   ],
   "method": "Signed return from next-session open to session 2/5/10 close. Daily adjusted OHLCV, normalized to the recorded signal price basis. Screening entry/stop/target are frozen reference levels; they are not execution fills and do not stop these horizon measurements. No fees, slippage, borrow costs or portfolio sizing. Only prospectively recorded confirmed triggers count toward summary statistics.",
-  "warnings": [
-    "ATI 2026-12-07: 2-session outcome missing data",
-    "ATI 2026-12-02: 5-session outcome missing data"
-  ]
+  "warnings": []
 }
