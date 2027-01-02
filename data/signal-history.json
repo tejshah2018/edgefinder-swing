@@ -51107,7 +51107,7 @@
       "date": "2026-12-31",
       "model_hash": "34a25d49cde7",
       "first_recorded_at": "2027-01-01T03:13:26.689Z",
-      "last_recorded_at": "2027-01-01T03:13:26.689Z",
+      "last_recorded_at": "2027-01-02T02:55:47.760Z",
       "downloaded": 124,
       "requested": 127,
       "missing_symbols": [
@@ -51119,7 +51119,7 @@
       "signals_recorded": 25
     }
   ],
-  "updated_at": "2027-01-01T03:13:26.689Z",
+  "updated_at": "2027-01-02T02:55:47.760Z",
   "last_scan_session": "2026-12-31",
   "model_hash": "34a25d49cde7",
   "horizons": [
